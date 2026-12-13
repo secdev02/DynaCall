@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Registration-free activation: see README.md. Valid for both bin/x86 and bin/x64. -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <assemblyIdentity type="win32" name="DynaCall" version="1.0.0.0"/>
+  <file name="DynaCall.dll">
+    <comClass clsid="{E2A4C3B1-6F0D-4C55-9B7E-3A1D5C8F2E64}"
+              progid="DynamicWrapper"
+              threadingModel="Apartment"
+              description="DynamicWrapper (DynaCall)"/>
+  </file>
+</assembly>
